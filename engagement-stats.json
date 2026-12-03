@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 24881,
-      "clicks": 175,
+      "views": 24890,
+      "clicks": 176,
       "byChannel": {
         "0": {
-          "views": 14908,
+          "views": 14914,
           "clicks": 92
         },
         "4": {
@@ -139,8 +139,8 @@
           "clicks": 0
         },
         "11": {
-          "views": 3759,
-          "clicks": 37
+          "views": 3762,
+          "clicks": 38
         },
         "13": {
           "views": 722,
@@ -269,5 +269,5 @@
       }
     }
   },
-  "updated_at": "2026-12-03T08:44:49.520Z"
+  "updated_at": "2026-12-03T08:46:49.521Z"
 }
