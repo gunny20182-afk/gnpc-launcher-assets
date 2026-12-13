@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 58397,
+      "views": 58411,
       "clicks": 424,
       "byChannel": {
         "0": {
-          "views": 34935,
+          "views": 34942,
           "clicks": 226
         },
         "4": {
@@ -139,7 +139,7 @@
           "clicks": 0
         },
         "11": {
-          "views": 9775,
+          "views": 9777,
           "clicks": 85
         },
         "13": {
@@ -147,11 +147,11 @@
           "clicks": 20
         },
         "14": {
-          "views": 3228,
+          "views": 3229,
           "clicks": 41
         },
         "15": {
-          "views": 6406,
+          "views": 6410,
           "clicks": 41
         },
         "16": {
@@ -239,23 +239,23 @@
       }
     },
     "noti_1796208765173": {
-      "views": 6347,
-      "clicks": 38,
+      "views": 6375,
+      "clicks": 39,
       "byChannel": {
         "0": {
-          "views": 2546,
-          "clicks": 18
+          "views": 2566,
+          "clicks": 19
         },
         "8": {
           "views": 2,
           "clicks": 0
         },
         "11": {
-          "views": 1209,
+          "views": 1211,
           "clicks": 9
         },
         "13": {
-          "views": 1198,
+          "views": 1204,
           "clicks": 6
         },
         "14": {
@@ -277,5 +277,5 @@
       }
     }
   },
-  "updated_at": "2026-12-13T14:18:33.280Z"
+  "updated_at": "2026-12-13T14:20:33.280Z"
 }
