@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67696,
+      "views": 67702,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 40249,
+          "views": 40251,
           "clicks": 256
         },
         "4": {
@@ -143,11 +143,11 @@
           "clicks": 94
         },
         "13": {
-          "views": 2561,
+          "views": 2564,
           "clicks": 23
         },
         "14": {
-          "views": 3823,
+          "views": 3824,
           "clicks": 45
         },
         "15": {
@@ -165,11 +165,11 @@
       }
     },
     "Pbm": {
-      "views": 1937,
+      "views": 1950,
       "clicks": 2,
       "byChannel": {
         "0": {
-          "views": 1368,
+          "views": 1377,
           "clicks": 2
         },
         "11": {
@@ -177,11 +177,11 @@
           "clicks": 0
         },
         "13": {
-          "views": 91,
+          "views": 94,
           "clicks": 0
         },
         "14": {
-          "views": 113,
+          "views": 114,
           "clicks": 0
         },
         "15": {
@@ -269,11 +269,11 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10778,
+      "views": 10791,
       "clicks": 72,
       "byChannel": {
         "0": {
-          "views": 4477,
+          "views": 4482,
           "clicks": 28
         },
         "8": {
@@ -281,15 +281,15 @@
           "clicks": 0
         },
         "11": {
-          "views": 2156,
+          "views": 2158,
           "clicks": 19
         },
         "13": {
-          "views": 2118,
+          "views": 2121,
           "clicks": 13
         },
         "14": {
-          "views": 973,
+          "views": 975,
           "clicks": 6
         },
         "15": {
@@ -297,7 +297,7 @@
           "clicks": 4
         },
         "16": {
-          "views": 81,
+          "views": 82,
           "clicks": 2
         },
         "17": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T14:08:33.148Z"
+  "updated_at": "2026-12-16T14:10:33.150Z"
 }
