@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67797,
+      "views": 67807,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 40306,
+          "views": 40308,
           "clicks": 256
         },
         "4": {
@@ -139,19 +139,19 @@
           "clicks": 0
         },
         "11": {
-          "views": 11530,
+          "views": 11533,
           "clicks": 94
         },
         "13": {
-          "views": 2566,
+          "views": 2568,
           "clicks": 23
         },
         "14": {
-          "views": 3829,
+          "views": 3830,
           "clicks": 45
         },
         "15": {
-          "views": 7225,
+          "views": 7227,
           "clicks": 51
         },
         "16": {
@@ -165,27 +165,27 @@
       }
     },
     "Pbm": {
-      "views": 2056,
+      "views": 2069,
       "clicks": 2,
       "byChannel": {
         "0": {
-          "views": 1443,
+          "views": 1451,
           "clicks": 2
         },
         "11": {
-          "views": 302,
+          "views": 303,
           "clicks": 0
         },
         "13": {
-          "views": 113,
+          "views": 115,
           "clicks": 0
         },
         "14": {
-          "views": 117,
+          "views": 118,
           "clicks": 0
         },
         "15": {
-          "views": 8,
+          "views": 9,
           "clicks": 0
         },
         "16": {
@@ -269,11 +269,11 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10859,
+      "views": 10866,
       "clicks": 73,
       "byChannel": {
         "0": {
-          "views": 4514,
+          "views": 4516,
           "clicks": 29
         },
         "8": {
@@ -281,11 +281,11 @@
           "clicks": 0
         },
         "11": {
-          "views": 2174,
+          "views": 2176,
           "clicks": 19
         },
         "13": {
-          "views": 2132,
+          "views": 2135,
           "clicks": 13
         },
         "14": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T14:30:33.160Z"
+  "updated_at": "2026-12-16T14:32:33.161Z"
 }
