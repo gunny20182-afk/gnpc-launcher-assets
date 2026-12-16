@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67256,
+      "views": 67264,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 39985,
+          "views": 39989,
           "clicks": 256
         },
         "4": {
@@ -143,11 +143,11 @@
           "clicks": 94
         },
         "13": {
-          "views": 2536,
+          "views": 2537,
           "clicks": 23
         },
         "14": {
-          "views": 3799,
+          "views": 3800,
           "clicks": 45
         },
         "15": {
@@ -155,7 +155,7 @@
           "clicks": 51
         },
         "16": {
-          "views": 2302,
+          "views": 2304,
           "clicks": 11
         },
         "17": {
@@ -165,11 +165,11 @@
       }
     },
     "Pbm": {
-      "views": 1111,
+      "views": 1130,
       "clicks": 1,
       "byChannel": {
         "0": {
-          "views": 735,
+          "views": 751,
           "clicks": 1
         },
         "11": {
@@ -177,7 +177,7 @@
           "clicks": 0
         },
         "13": {
-          "views": 60,
+          "views": 61,
           "clicks": 0
         },
         "14": {
@@ -189,7 +189,7 @@
           "clicks": 0
         },
         "16": {
-          "views": 23,
+          "views": 25,
           "clicks": 0
         }
       }
@@ -269,8 +269,8 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10334,
-      "clicks": 70,
+      "views": 10335,
+      "clicks": 71,
       "byChannel": {
         "0": {
           "views": 4302,
@@ -281,8 +281,8 @@
           "clicks": 0
         },
         "11": {
-          "views": 2052,
-          "clicks": 17
+          "views": 2053,
+          "clicks": 18
         },
         "13": {
           "views": 2018,
@@ -307,11 +307,11 @@
       }
     },
     "noti_1797391018513": {
-      "views": 5,
+      "views": 6,
       "clicks": 0,
       "byChannel": {
         "0": {
-          "views": 1,
+          "views": 2,
           "clicks": 0
         },
         "11": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T12:06:33.074Z"
+  "updated_at": "2026-12-16T12:08:33.075Z"
 }
