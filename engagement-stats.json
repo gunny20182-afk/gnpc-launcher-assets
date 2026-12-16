@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67711,
+      "views": 67725,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 40254,
+          "views": 40261,
           "clicks": 256
         },
         "4": {
@@ -139,23 +139,23 @@
           "clicks": 0
         },
         "11": {
-          "views": 11515,
+          "views": 11516,
           "clicks": 94
         },
         "13": {
-          "views": 2565,
+          "views": 2566,
           "clicks": 23
         },
         "14": {
-          "views": 3825,
+          "views": 3826,
           "clicks": 45
         },
         "15": {
-          "views": 7217,
+          "views": 7220,
           "clicks": 51
         },
         "16": {
-          "views": 2324,
+          "views": 2325,
           "clicks": 11
         },
         "17": {
@@ -165,23 +165,23 @@
       }
     },
     "Pbm": {
-      "views": 1957,
+      "views": 1966,
       "clicks": 2,
       "byChannel": {
         "0": {
-          "views": 1380,
+          "views": 1385,
           "clicks": 2
         },
         "11": {
-          "views": 291,
+          "views": 292,
           "clicks": 0
         },
         "13": {
-          "views": 95,
+          "views": 96,
           "clicks": 0
         },
         "14": {
-          "views": 115,
+          "views": 116,
           "clicks": 0
         },
         "15": {
@@ -189,7 +189,7 @@
           "clicks": 0
         },
         "16": {
-          "views": 69,
+          "views": 70,
           "clicks": 0
         }
       }
@@ -269,23 +269,23 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10800,
-      "clicks": 72,
+      "views": 10808,
+      "clicks": 73,
       "byChannel": {
         "0": {
-          "views": 4486,
-          "clicks": 28
+          "views": 4489,
+          "clicks": 29
         },
         "8": {
           "views": 2,
           "clicks": 0
         },
         "11": {
-          "views": 2160,
+          "views": 2163,
           "clicks": 19
         },
         "13": {
-          "views": 2123,
+          "views": 2125,
           "clicks": 13
         },
         "14": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T14:12:33.151Z"
+  "updated_at": "2026-12-16T14:14:33.153Z"
 }
