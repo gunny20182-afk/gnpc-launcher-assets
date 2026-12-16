@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67753,
+      "views": 67760,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 40276,
+          "views": 40279,
           "clicks": 256
         },
         "4": {
@@ -139,7 +139,7 @@
           "clicks": 0
         },
         "11": {
-          "views": 11522,
+          "views": 11524,
           "clicks": 94
         },
         "13": {
@@ -155,7 +155,7 @@
           "clicks": 51
         },
         "16": {
-          "views": 2327,
+          "views": 2329,
           "clicks": 11
         },
         "17": {
@@ -165,19 +165,19 @@
       }
     },
     "Pbm": {
-      "views": 1997,
+      "views": 2008,
       "clicks": 2,
       "byChannel": {
         "0": {
-          "views": 1401,
+          "views": 1404,
           "clicks": 2
         },
         "11": {
-          "views": 297,
+          "views": 299,
           "clicks": 0
         },
         "13": {
-          "views": 105,
+          "views": 109,
           "clicks": 0
         },
         "14": {
@@ -189,7 +189,7 @@
           "clicks": 0
         },
         "16": {
-          "views": 70,
+          "views": 72,
           "clicks": 0
         }
       }
@@ -269,11 +269,11 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10831,
+      "views": 10837,
       "clicks": 73,
       "byChannel": {
         "0": {
-          "views": 4500,
+          "views": 4501,
           "clicks": 29
         },
         "8": {
@@ -281,15 +281,15 @@
           "clicks": 0
         },
         "11": {
-          "views": 2169,
+          "views": 2171,
           "clicks": 19
         },
         "13": {
-          "views": 2127,
+          "views": 2129,
           "clicks": 13
         },
         "14": {
-          "views": 979,
+          "views": 980,
           "clicks": 6
         },
         "15": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T14:20:33.154Z"
+  "updated_at": "2026-12-16T14:22:33.156Z"
 }
