@@ -123,11 +123,11 @@
       }
     },
     "Săn Pet Chí Tôn T11": {
-      "views": 67676,
+      "views": 67685,
       "clicks": 480,
       "byChannel": {
         "0": {
-          "views": 40235,
+          "views": 40241,
           "clicks": 256
         },
         "4": {
@@ -139,7 +139,7 @@
           "clicks": 0
         },
         "11": {
-          "views": 11512,
+          "views": 11514,
           "clicks": 94
         },
         "13": {
@@ -147,7 +147,7 @@
           "clicks": 23
         },
         "14": {
-          "views": 3822,
+          "views": 3823,
           "clicks": 45
         },
         "15": {
@@ -165,11 +165,11 @@
       }
     },
     "Pbm": {
-      "views": 1910,
+      "views": 1925,
       "clicks": 2,
       "byChannel": {
         "0": {
-          "views": 1345,
+          "views": 1359,
           "clicks": 2
         },
         "11": {
@@ -181,7 +181,7 @@
           "clicks": 0
         },
         "14": {
-          "views": 112,
+          "views": 113,
           "clicks": 0
         },
         "15": {
@@ -269,11 +269,11 @@
       }
     },
     "noti_1796208765173": {
-      "views": 10564,
-      "clicks": 71,
+      "views": 10719,
+      "clicks": 72,
       "byChannel": {
         "0": {
-          "views": 4384,
+          "views": 4454,
           "clicks": 28
         },
         "8": {
@@ -281,23 +281,23 @@
           "clicks": 0
         },
         "11": {
-          "views": 2110,
-          "clicks": 18
+          "views": 2144,
+          "clicks": 19
         },
         "13": {
-          "views": 2073,
+          "views": 2104,
           "clicks": 13
         },
         "14": {
-          "views": 946,
+          "views": 964,
           "clicks": 6
         },
         "15": {
-          "views": 940,
+          "views": 941,
           "clicks": 4
         },
         "16": {
-          "views": 79,
+          "views": 80,
           "clicks": 2
         },
         "17": {
@@ -325,5 +325,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T14:02:33.146Z"
+  "updated_at": "2026-12-16T14:04:33.146Z"
 }
